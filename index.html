@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityFix | Smart Civic Platform</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f3f6fb;
+            color: #172033;
+        }
+
+        header {
+            background: #123c69;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .dashboard-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .dashboard-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .dashboard-card h2 {
+            margin-bottom: 15px;
+            color: #123c69;
+        }
+
+        .dashboard-card p {
+            color: #667085;
+            margin-bottom: 20px;
+        }
+
+        .dashboard-card a {
+            display: inline-block;
+            background: #1769aa;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .dashboard-card a:hover {
+            background: #0d4777;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #667085;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CityFix</h1>
+        <p>AI-Powered Smart Civic Issue Reporting & Resolution Platform</p>
+    </header>
+
+    <main>
+        <h2>Welcome to CityFix</h2>
+        <p>Select your dashboard to continue.</p>
+
+        <div class="dashboard-container">
+
+            <div class="dashboard-card">
+                <h2>Citizen Dashboard</h2>
+                <p>Report civic issues and track complaints.</p>
+                <a href="./citizen-dashboard/index.html">
+                    Open Dashboard
+                </a>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>Admin Dashboard</h2>
+                <p>Manage complaints and monitor city issues.</p>
+                <a href="./admin-dashboard/index.html">
+                    Open Dashboard
+                </a>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>Department Dashboard</h2>
+                <p>Manage assigned complaints and update progress.</p>
+                <a href="./department-dashboard/index.html">
+                    Open Dashboard
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 CityFix | Building Better Cities Together</p>
+    </footer>
+
+</body>
+</html>
